@@ -1,0 +1,11 @@
+# Wi-Fi password lives here, never commit it
+wifi_config.py
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS / editor
+.vscode/
+Thumbs.db
+desktop.ini
